@@ -1,6 +1,6 @@
 # AceWear
 
-AceWear is a desktop toolkit for creating, editing, and exporting FiveM weapon resources. Built with Electron and Svelte 5, it provides a streamlined workflow for generating ready-to-use server-side weapon configurations.
+AceWear is a desktop toolkit for creating, editing, and exporting FiveM weapon resources. Built with productivity in mind, it provides a streamlined workflow for generating ready-to-use server-side weapon configurations.
 
 ## Features
 
